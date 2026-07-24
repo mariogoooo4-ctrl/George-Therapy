@@ -1,0 +1,369 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>George Therapy | Healing Minds With Genuine Care</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+            background-color: #fff8f2; /* background from theme */
+            scroll-behavior: smooth;
+        }
+        .pebble-shape {
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+        }
+        .stipple-bg {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            pointer-events: none;
+        }
+        .organic-frame {
+            mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23000' d='M44.7,-76.4C58.3,-69.2,70.1,-58.4,78.3,-45.3C86.5,-32.2,91.1,-16.1,90.1,-0.6C89.1,14.9,82.5,29.8,73.4,43C64.3,56.2,52.7,67.7,39.1,75C25.5,82.2,10,85.2,-5.3,94.4C-20.6,103.6,-35.6,119,-48.9,118.8C-62.1,118.5,-73.6,102.7,-82.1,87.6C-90.6,72.5,-96.2,58.2,-99.8,43.1C-103.4,28.1,-105.1,12.3,-101.4,-2.2C-97.7,-16.7,-88.7,-29.8,-79.1,-41.8C-69.5,-53.8,-59.4,-64.7,-47.2,-72.9C-35,-81.1,-20.7,-86.7,-4.8,-78.3C11,-70,22,-68,44.7,-76.4Z' transform='translate(100 100)' /%3E%3C/svg%3E");
+            mask-size: contain;
+            mask-repeat: no-repeat;
+            mask-position: center;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#f6f0ea",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#009e9e",
+                        "on-surface-variant": "#414848",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f9f2ec",
+                        "inverse-surface": "#33302c",
+                        "on-secondary-fixed": "#321200",
+                        "primary-container": "#0d2b2b",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#78f6f5",
+                        "surface-variant": "#e8e1dc",
+                        "outline": "#717878",
+                        "on-background": "#1e1b18",
+                        "on-tertiary-fixed": "#002020",
+                        "on-secondary-container": "#672c00",
+                        "surface-bright": "#fff8f2",
+                        "tertiary-fixed-dim": "#58d9d9",
+                        "on-primary-fixed": "#012020",
+                        "surface-container-highest": "#e8e1dc",
+                        "on-secondary": "#ffffff",
+                        "primary": "#001515",
+                        "primary-fixed": "#c9e9e8",
+                        "on-secondary-fixed-variant": "#763300",
+                        "primary-fixed-dim": "#aecccc",
+                        "tertiary": "#001515",
+                        "surface": "#fff8f2",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#fe893c",
+                        "outline-variant": "#c1c8c7",
+                        "on-tertiary-fixed-variant": "#004f50",
+                        "surface-container": "#f3ede7",
+                        "on-surface": "#1e1b18",
+                        "on-error-container": "#93000a",
+                        "secondary": "#9a4600",
+                        "background": "#fff8f2",
+                        "surface-dim": "#dfd9d3",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#2f4c4b",
+                        "on-primary-container": "#769393",
+                        "surface-tint": "#476363",
+                        "tertiary-container": "#002c2c",
+                        "secondary-fixed": "#ffdbc9",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#ffb68d",
+                        "inverse-primary": "#aecccc",
+                        "surface-container-high": "#eee7e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem", /* Adjusted to 1.5rem per brand guide */
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "container-max": "1200px",
+                        "margin-desktop": "48px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Hanken Grotesk"],
+                        "display": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface overflow-x-hidden">
+<div class="stipple-bg fixed inset-0 z-0"></div>
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full bg-background dark:bg-background z-50">
+<nav class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto w-full">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">
+                George Therapy
+            </div>
+<div class="hidden md:flex items-center gap-8 font-label-md text-label-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#services">Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#about">About</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#faq">FAQ</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-full font-label-md text-label-md hover:bg-on-tertiary-container transition-all Active:scale-95 duration-200">
+                Book Session
+            </button>
+</nav>
+</header>
+<main class="relative z-10 pt-24">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-12 md:py-24 max-w-container-max mx-auto overflow-visible">
+<div class="bg-surface-container-low rounded-[3rem] p-8 md:p-16 flex flex-col md:flex-row items-center gap-12 relative overflow-hidden">
+<!-- Playful Decorative Elements -->
+<div class="absolute top-[-20px] left-[-20px] w-40 h-40 bg-on-tertiary-container opacity-10 pebble-shape animate-pulse"></div>
+<div class="absolute bottom-[-40px] right-[-40px] w-64 h-64 bg-secondary-container opacity-10 pebble-shape"></div>
+<div class="w-full md:w-1/2 space-y-6 relative z-10">
+<h1 class="font-display text-display text-primary leading-tight md:text-[64px] md:leading-[1.1]">
+                        Healing Minds With <span class="text-secondary">Genuine Care</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        Personalized therapy designed to help you navigate life's challenges with clarity, resilience, and warmth.
+                    </p>
+<div class="pt-4 flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-md text-label-md hover:bg-secondary transition-colors duration-300 shadow-lg">
+                            Start Your Free Assessment
+                        </button>
+<button class="border-2 border-primary text-primary px-8 py-4 rounded-full font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-all duration-300">
+                            View Services
+                        </button>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative">
+<div class="relative w-full aspect-square max-w-md mx-auto">
+<div class="absolute inset-0 bg-secondary opacity-20 pebble-shape scale-110 -rotate-6"></div>
+<div class="absolute inset-0 bg-tertiary-fixed opacity-30 pebble-shape scale-105 rotate-3"></div>
+<div class="relative w-full h-full organic-frame overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover" data-alt="A warm, professional portrait of a therapist named George, who has a kind and empathetic expression. He is wearing a casual but neat dark teal sweater. The background is a soft, warm cream with organic, hand-drawn shapes in pastel colors, reflecting a modern wellness brand aesthetic with grain texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgTGrpaJaCbZ-rnJchreYXxBSsZcs4x7pak8lm6qxfiXbEG0qs8pICqDZdHH1RjnCYrcFZRmM6EAEN6UqhhqmwEFQTFBRXTNHH4TX-MsLiWXP9lBKvRB-1bwhESCui1BZrMiC-498-gXxsWJoCotWg4AzAP-k4r4CrQ8wVaB_Ggd7O1_Vj2bPWkX2-cKSeutbRWAB3rQTwOGW1yH89wuqSvZvyJBcM6PrBXr35E5NIlju45U12_shvMqOAhnDNZTlqbwJ0iLfqoxIcTQ">
+</div>
+</div>
+<!-- Mini Floating Elements (Illustrations) -->
+<div class="absolute -top-4 -right-4 bg-white p-4 rounded-full shadow-xl border border-surface-container animate-bounce hidden md:block">
+<span class="material-symbols-outlined text-secondary text-3xl">favorite</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Services: Bento Grid Style -->
+<section class="px-margin-mobile md:px-margin-desktop py-20 max-w-container-max mx-auto" id="services">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-primary">Specialized Therapy Services</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Focused approaches to help you thrive in every aspect of your life.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service Card 1 -->
+<div class="bg-surface-container rounded-xl p-8 hover:shadow-xl transition-shadow duration-300 border border-outline-variant/30 flex flex-col justify-between group">
+<div>
+<div class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center mb-6 group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-on-secondary-container text-3xl">psychology</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Kinsey Therapy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">A nuanced approach to exploring identity, orientation, and relationship dynamics with complete safety.</p>
+</div>
+<button class="mt-8 text-secondary font-label-md flex items-center gap-2 hover:underline">
+                        Learn more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<!-- Service Card 2: Larger feature -->
+<div class="bg-primary-container rounded-xl p-8 md:col-span-1 text-on-primary hover:shadow-xl transition-shadow duration-300 flex flex-col justify-between">
+<div>
+<div class="w-16 h-16 bg-on-tertiary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-white text-3xl">groups</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4 text-on-tertiary-container">Couples Growth</h3>
+<p class="font-body-md text-body-md opacity-80">Strengthening connections through empathetic communication and shared vulnerability exercises.</p>
+</div>
+<div class="mt-8">
+<div class="flex -space-x-2">
+<div class="w-10 h-10 rounded-full border-2 border-primary-container overflow-hidden bg-surface">
+<img class="w-full h-full object-cover" data-alt="A small profile avatar of a smiling young woman with bright eyes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQI0scd4Ghh6zyzipbhEhURms0g7Bn3uwuJxvVmiBcjE7yKrKT9dBKjXOq50d-D_fV_8zzzJf1KVCmD00Q4yxKHSKJiTe4C2d-LPDQ1s3UodagjSuRMRm0b0chrJW2RS53gGzWOEgy3IHos2eLDDkkMI0weg16Cbe5mzyTDNAI--cMQPNsFCS-DvOz-k37DCkkIk65yFXfD-iwedqZjnzVYsgXmmzKqeOiMoLmyiZ6spXfk3xlURBbnIi5y_OkGlgymQjOhHa19_I">
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary-container overflow-hidden bg-surface">
+<img class="w-full h-full object-cover" data-alt="A small profile avatar of a man with a warm smile and gentle features." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCdnUNVBp-UoP9BGqZZZIe1ECKyYqLvOeN90S0TS71NypLUcy9MdYcdLs6aP5HpCEUg6eylDdyZzuU-fBvWM1CKNsQ5nHxXtaQb_y4upH0pB18ys1K2gbQVwLnVLpj4n_BQXpnXxmHEusw6guLkQZSmXA0rEYl_nyWmZgfs-pp2rrlvyn-jztNYsUWNdiXXSy1O8ih6oivP1KZe_2mqlJXynLzhg6uxLFVONOlmQWRikdAwdB9sFDbgn5BFnhoAhBT8HE1lWsjhYo">
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary-container bg-secondary-container flex items-center justify-center font-bold text-xs text-on-secondary-container">
+                                +50
+                            </div>
+</div>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface-container rounded-xl p-8 hover:shadow-xl transition-shadow duration-300 border border-outline-variant/30 flex flex-col justify-between group">
+<div>
+<div class="w-16 h-16 bg-tertiary-fixed rounded-full flex items-center justify-center mb-6 group-hover:-rotate-12 transition-transform">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-3xl">self_improvement</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Mindfulness &amp; Anxiety</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Practical tools to manage stress and find your center in a fast-paced world.</p>
+</div>
+<button class="mt-8 text-secondary font-label-md flex items-center gap-2 hover:underline">
+                        Learn more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Meet George Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-20 bg-surface-container-high overflow-hidden relative" id="about">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-16 relative z-10">
+<div class="w-full md:w-5/12">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-32 h-32 bg-secondary opacity-10 pebble-shape rotate-45"></div>
+<div class="rounded-[2.5rem] overflow-hidden border-8 border-white shadow-2xl rotate-2">
+<img class="w-full aspect-[4/5] object-cover" data-alt="A high-quality photo of George in his cozy, sunlit therapy office. He is sitting in a comfortable armchair, holding a mug, and looking warmly toward the camera. The office has plants, soft textures, and warm lighting, creating a safe and inviting atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1k8QQezFc4G_58fQqOPCVg5YwqQIt2LZjpkQ5099jIetQQI2hs3V_iayzQMCg0f4EFAwJeM3-SssPgbDCj4tS9y-KLrk4MYnGOAeBdzSt7-IVGvkzCKZaE-ru0KXnEoNRgNWOctxU2YD46aK_3K-u1X0nzN6VcRASCoMMVSA-Bg7AKf50Cv9G6vsg0M-hDOll7_xqc0FZEOF-5AbEQcSmjDWmDLD-AUMJekTpOhI8jj2LDKt_Q9T8YE3wyoqkne1SGTVgICzKsZBNWA">
+</div>
+<div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl border border-surface-variant">
+<p class="font-display text-headline-md text-secondary leading-none">12+</p>
+<p class="font-label-md text-on-surface-variant">Years Experience</p>
+</div>
+</div>
+</div>
+<div class="w-full md:w-7/12 space-y-6">
+<div class="inline-block px-4 py-1 rounded-full bg-on-tertiary-container/10 text-on-tertiary-container font-label-md text-sm mb-2">About George</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Your Partner in Mental Wellness</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Hello, I'm George. I believe that therapy shouldn't feel clinical or cold. It should feel like a safe conversation where you're truly heard. My approach combines evidence-based techniques with a deep sense of human connection.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant italic border-l-4 border-secondary pl-6 py-2 bg-white/30 rounded-r-lg">
+                        "The goal isn't just to heal the past, but to empower you to create a future where you feel fully alive and authentic."
+                    </p>
+<div class="grid grid-cols-2 gap-4 pt-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-tertiary-container">verified_user</span>
+<span class="font-label-md text-on-surface">Licensed Practitioner</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-tertiary-container">schedule</span>
+<span class="font-label-md text-on-surface">Flexible Scheduling</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-24 max-w-container-max mx-auto" id="faq">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary">Common Questions</h2>
+</div>
+<div class="max-w-3xl mx-auto space-y-4">
+<!-- FAQ Item 1 -->
+<details class="group bg-white rounded-2xl border border-surface-container-high overflow-hidden" open="">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none font-headline-md text-primary group-hover:bg-surface-container-low transition-colors">
+                        How long is a typical session?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-6 pt-0 font-body-md text-on-surface-variant border-t border-surface-container-low">
+                        Standard therapy sessions are 50 minutes long. However, I also offer extended 80-minute sessions for couples or intensive exploration when requested.
+                    </div>
+</details>
+<!-- FAQ Item 2 -->
+<details class="group bg-white rounded-2xl border border-surface-container-high overflow-hidden">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none font-headline-md text-primary group-hover:bg-surface-container-low transition-colors">
+                        Do you offer online therapy?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-6 pt-0 font-body-md text-on-surface-variant border-t border-surface-container-low">
+                        Yes, I offer secure, HIPAA-compliant video sessions for clients worldwide. Many find the comfort of their own home helps them open up more easily.
+                    </div>
+</details>
+<!-- FAQ Item 3 -->
+<details class="group bg-white rounded-2xl border border-surface-container-high overflow-hidden">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none font-headline-md text-primary group-hover:bg-surface-container-low transition-colors">
+                        What should I expect from the first session?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-6 pt-0 font-body-md text-on-surface-variant border-t border-surface-container-low">
+                        The initial "intake" session is about getting to know each other. We'll discuss your history, what brings you to therapy now, and what you hope to achieve. It's also a great time for you to see if my style feels like a good fit for you.
+                    </div>
+</details>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-20">
+<div class="max-w-container-max mx-auto bg-secondary-container rounded-[3rem] p-12 md:p-24 text-center space-y-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white opacity-10 pebble-shape -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-48 h-48 bg-primary opacity-10 pebble-shape translate-y-1/2 -translate-x-1/2"></div>
+<h2 class="font-display text-display text-on-secondary-fixed leading-tight relative z-10">Ready to start your journey?</h2>
+<p class="font-body-lg text-body-lg text-on-secondary-fixed max-w-xl mx-auto relative z-10">
+                    Take the first step toward a healthier mind. Book a discovery call today and see how genuine care can make a difference.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4 relative z-10">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-full font-headline-md hover:shadow-2xl hover:scale-105 transition-all">
+                        Book Your First Session
+                    </button>
+<button class="bg-white text-primary px-10 py-5 rounded-full font-headline-md hover:bg-surface-container transition-all">
+                        Contact George
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-highest w-full rounded-t-xl mt-12">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 max-w-container-max mx-auto w-full">
+<div class="mb-8 md:mb-0">
+<div class="font-headline-md text-headline-md text-primary mb-2">George Therapy</div>
+<p class="text-on-surface-variant font-body-md opacity-70">Empathetic care for modern life.</p>
+</div>
+<div class="flex gap-8 mb-8 md:mb-0 font-body-md text-body-md">
+<a class="text-on-surface-variant hover:underline hover:text-primary transition-opacity hover:opacity-80" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:underline hover:text-primary transition-opacity hover:opacity-80" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:underline hover:text-primary transition-opacity hover:opacity-80" href="#">Contact</a>
+</div>
+<div class="text-on-surface-variant font-body-md opacity-60">
+                © 2024 George Therapy. All rights reserved.
+            </div>
+</div>
+</footer>
+<!-- FAB (Suppressed on sub-pages, but shown here as it's the home) -->
+<div class="fixed bottom-8 right-8 z-40">
+<button class="bg-secondary text-on-secondary w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all group">
+<span class="material-symbols-outlined text-3xl">chat</span>
+<span class="absolute right-20 bg-white text-primary px-4 py-2 rounded-xl text-sm font-bold shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none border border-surface-container">Have a question?</span>
+</button>
+</div>
+<script>
+        // Simple scroll reveal for nav elevation
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+                header.classList.remove('bg-background');
+                header.classList.add('bg-white/90', 'backdrop-blur-md');
+            } else {
+                header.classList.remove('shadow-md', 'bg-white/90', 'backdrop-blur-md');
+                header.classList.add('bg-background');
+            }
+        });
+    </script>
+
+
+</body></html>
